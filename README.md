@@ -11,6 +11,8 @@
 </p>
 
 <p align="center">
+  <a href="https://reikama414.github.io/starry-night-3d/">Live demo</a>
+  ·
   <a href="https://github.com/ReiKama414/starry-night-3d">Star</a>
   ·
   <a href="https://reikama414.vercel.app/">Portfolio</a>
@@ -115,6 +117,7 @@ Application source is MIT. Dependencies in `package.json` keep their own license
 
 | | |
 | --- | --- |
+| Live demo | [GitHub Pages](https://reikama414.github.io/starry-night-3d/) |
 | Repository | [starry-night-3d](https://github.com/ReiKama414/starry-night-3d) |
 | Author | [ReiKama414](https://github.com/ReiKama414) |
 | Portfolio | [Personal site](https://reikama414.vercel.app/) |

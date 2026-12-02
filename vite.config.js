@@ -1,6 +1,8 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  // Local `npm run dev` stays at `/`; GitHub Actions sets GITHUB_PAGES for project Pages
+  base: process.env.GITHUB_PAGES === 'true' ? '/starry-night-3d/' : '/',
   build: {
     rollupOptions: {
       output: {

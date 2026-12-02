@@ -11,6 +11,8 @@
 </p>
 
 <p align="center">
+  <a href="https://reikama414.github.io/starry-night-3d/">線上展示</a>
+  ·
   <a href="https://github.com/ReiKama414/starry-night-3d">Star</a>
   ·
   <a href="https://reikama414.vercel.app/">個人網站</a>
@@ -115,6 +117,7 @@ starry-night-3d/
 
 | | |
 | --- | --- |
+| 線上展示 | [GitHub Pages](https://reikama414.github.io/starry-night-3d/) |
 | 倉庫 | [starry-night-3d](https://github.com/ReiKama414/starry-night-3d) |
 | 作者 | [ReiKama414](https://github.com/ReiKama414) |
 | 作品集 | [個人網站](https://reikama414.vercel.app/) |
